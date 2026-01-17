@@ -72,8 +72,7 @@ body {
 }
 /* HERO */
 .hero{
-    display:grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
     gap:28px;
     background-color: lightgray;
     border-top-left-radius: 12px;
@@ -86,6 +85,7 @@ body {
 .hero-left{
     padding:12px 8px;
     display:flex;
+    width: 70%;
     flex-direction:column;
     justify-content:center;
     gap:18px;
